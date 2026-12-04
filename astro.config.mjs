@@ -7,7 +7,5 @@ export default defineConfig({
   vite: {
     base: './',
   },
-  site: 'https://lukas.damiska.xyz',
+  site: 'https://y2uko.github.io/tpw1a',
 });
-
-
