@@ -1,0 +1,52 @@
+---
+import logoImage from '../assets/logo.png';
+import stylesheetUrl from '../styles/global.css?url';
+import Navigation from '../components/Navigation.astro';
+import { getRelativePath } from '../utils/sitePath';
+
+interface Props {
+    title?: string; 
+    lang?: 'cs' | 'en'; 
+}
+
+const { title = 'Theme Gallery', lang = 'cs' } = Astro.props;
+const stylesheetHref = import.meta.env.PROD
+    ? getRelativePath(stylesheetUrl, Astro.url.pathname)
+    : stylesheetUrl;
+---
+
+<!doctype html>
+<html lang={lang}>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="A gallery of contemporary artists and visual concepts." />
+        <script is:inline>
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.dataset.theme = 'dark';
+                }
+            } catch (error) {
+                console.error('Unable to load the saved theme preference.', error);
+            }
+        </script>
+        <link rel="stylesheet" href={stylesheetHref} />
+        <link
+            rel="icon"
+            type="image/png"
+            href={getRelativePath(logoImage.src, Astro.url.pathname)}
+        />
+        <title>{title}</title>
+    </head>
+    <body>
+        <div class="site">
+            <Navigation />
+            <main class="site__main">
+                <slot />
+            </main>
+            <footer class="site__footer">
+                <p>&copy; 2026 Theme Gallery. Všechna práva vyhrazena.</p>
+            </footer>
+        </div>
+    </body>
+</html>

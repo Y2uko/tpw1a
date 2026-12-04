@@ -1,0 +1,17 @@
+---
+import creatorsData from '../data/creators.json';
+import CreatorCard from './CreatorCard.astro';
+import Hero from './Hero.astro';
+
+---
+
+<Hero
+    titleHighlight="CREATORS"
+    description="Poznej životní příběhy a vizi kreativních tvůrců, kteří tvoří bez kompromisů."
+/>
+
+<section class="creators-section" aria-label="Creators">
+    <div class="creators-grid">
+        {creatorsData.map((creator) => <CreatorCard creator={creator} />)}
+    </div>
+</section>

@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700;900&display=swap');
+@import './foundation.css';
+@import './navigation.css';
+@import './hero.css';
+@import './about.css';
+@import './gallery.css';
+@import './creators.css';
+@import './work-detail.css';
+@import './responsive.css';

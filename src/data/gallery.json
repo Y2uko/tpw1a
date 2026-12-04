@@ -1,0 +1,541 @@
+[
+  {
+    "id": 1,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Gachiakuta",
+    "type": "comic",
+    "workSlug": "gachiakuta",
+    "summary": "Rudo žije v chudinské čtvrti plovoucího města, kde bohatí odhazují odpad do propasti pod sebou. Když je falešně obviněn z vraždy a svržen dolů, čeká ho svět plný nebezpečných odpadních příšer. Aby odhalil pravdu a našel cestu zpět, přidá se ke skupině zvané Cleaners.",
+    "image": "/images/gallery/gachiakuta-01.jpg",
+    "alt": "Gachiakuta manga artwork by Kei Urana"
+  },
+  {
+    "id": 6,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Gachiakuta — 02",
+    "workSlug": "gachiakuta",
+    "image": "/images/gallery/gachiakuta-02.jpg",
+    "alt": "Additional Gachiakuta manga artwork by Kei Urana"
+  },
+  {
+    "id": 7,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Gachiakuta — 03",
+    "workSlug": "gachiakuta",
+    "image": "/images/gallery/gachiakuta-03.jpg",
+    "alt": "Additional Gachiakuta manga artwork by Kei Urana"
+  },
+  {
+    "id": 8,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Gachiakuta — 04",
+    "workSlug": "gachiakuta",
+    "image": "/images/gallery/gachiakuta-04.jpg",
+    "alt": "Additional Gachiakuta manga artwork by Kei Urana"
+  },
+  {
+    "id": 9,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Gachiakuta — 05",
+    "workSlug": "gachiakuta",
+    "image": "/images/gallery/gachiakuta-05.jpg",
+    "alt": "Additional Gachiakuta manga artwork by Kei Urana"
+  },
+  {
+    "id": 31,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Nokase",
+    "type": "comic",
+    "workSlug": "nokase",
+    "summary": "Akční fantasy one-shot, který Kei Urana přihlásila do soutěže Magazine Grand Prix v roce 2018 a získala s ním ocenění. Jde o jednu z jejích raných publikovaných prací; dostupné zdroje uvádějí její žánr a vznik, nikoli podrobnou anotaci děje.",
+    "image": "/images/gallery/nokase-01.jpg",
+    "alt": "Nokase cover artwork by Kei Urana"
+  },
+  {
+    "id": 32,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Nokase — 02",
+    "workSlug": "nokase",
+    "image": "/images/gallery/nokase-02.jpeg",
+    "alt": "Additional Nokase manga artwork by Kei Urana"
+  },
+  {
+    "id": 33,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Nokase — 03",
+    "workSlug": "nokase",
+    "image": "/images/gallery/nokase-03.jpeg",
+    "alt": "Additional Nokase manga artwork by Kei Urana"
+  },
+  {
+    "id": 34,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Nokase — 04",
+    "workSlug": "nokase",
+    "image": "/images/gallery/nokase-04.jpeg",
+    "alt": "Additional Nokase manga artwork by Kei Urana"
+  },
+  {
+    "id": 35,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Shikido",
+    "type": "comic",
+    "workSlug": "shikido",
+    "summary": "Akční one-shot s motivy bojových umění. Kei Urana za něj získala ocenění v soutěži Rookie Manga Awards v roce 2019; patří mezi její rané práce před Gachiakutou. Dostupné zdroje popisují jeho žánr a historii, ne však podrobný děj.",
+    "image": "/images/gallery/Shikido-01.jpeg",
+    "alt": "Shikido cover artwork by Kei Urana"
+  },
+  {
+    "id": 36,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Shikido — 02",
+    "workSlug": "shikido",
+    "image": "/images/gallery/shikido-02.png",
+    "alt": "Additional Shikido manga artwork by Kei Urana"
+  },
+  {
+    "id": 37,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Shikido — 03",
+    "workSlug": "shikido",
+    "image": "/images/gallery/shikido-03.jpg",
+    "alt": "Additional Shikido manga artwork by Kei Urana"
+  },
+  {
+    "id": 38,
+    "creatorId": "kei-urana",
+    "artist": "Kei Urana",
+    "title": "Shikido — 04",
+    "workSlug": "shikido",
+    "image": "/images/gallery/shikido-04.jpeg",
+    "alt": "Additional Shikido manga artwork by Kei Urana"
+  },
+  {
+    "id": 24,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — 917",
+    "image": "/images/gallery/yang-qi917-.jpg",
+    "alt": "Artwork by Yang Qi"
+  },
+  {
+    "id": 25,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — 917-01",
+    "image": "/images/gallery/yang-qi917-01.jpg",
+    "alt": "Artwork by Yang Qi"
+  },
+  {
+    "id": 26,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — 917-0605",
+    "image": "/images/gallery/yang-qi917-0605.jpg",
+    "alt": "Artwork by Yang Qi"
+  },
+  {
+    "id": 27,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — 917-1-02b",
+    "image": "/images/gallery/yang-qi917-1-02b.jpg",
+    "alt": "Artwork by Yang Qi"
+  },
+  {
+    "id": 28,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Export 1",
+    "image": "/images/gallery/yang-qi917-export-1.jpg",
+    "alt": "Artwork by Yang Qi"
+  },
+  {
+    "id": 29,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — HFL",
+    "image": "/images/gallery/yang-qi917-hfl-new-08a.jpg",
+    "alt": "Artwork by Yang Qi"
+  },
+  {
+    "id": 30,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — 02b",
+    "image": "/images/gallery/yang-qi917-yang-qi917-02b-1.jpg",
+    "alt": "Artwork by Yang Qi"
+  },
+  {
+    "id": 40,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Game Editor Scene",
+    "image": "/images/gallery/yang-qi917-7fec4285gy1ia7okgiy5yj21bs0p47wh.webp",
+    "alt": "Black Myth: Wukong scene in a game development editor"
+  },
+  {
+    "id": 41,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Production Reference",
+    "image": "/images/gallery/yang-qi917-7fec4285gy1ia7okjvwj2j23401r04qq.jpeg",
+    "alt": "Production reference photo related to Black Myth: Wukong"
+  },
+  {
+    "id": 42,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Behind the Scenes",
+    "image": "/images/gallery/yang-qi917-7fec4285gy1ia7okm1fj7j22yo1o04qq.jpeg",
+    "alt": "Behind-the-scenes production photo related to Black Myth: Wukong"
+  },
+  {
+    "id": 43,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Character Concepts",
+    "image": "/images/gallery/yang-qi917-7fec4285gy1ia7okv48irj23401r01ky.jpeg",
+    "alt": "Character concept sheet for Black Myth: Wukong by Yang Qi"
+  },
+  {
+    "id": 44,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Location Reference",
+    "image": "/images/gallery/yang-qi917-819.jpeg",
+    "alt": "Location reference photo related to Black Myth: Wukong"
+  },
+  {
+    "id": 45,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Game Scene",
+    "image": "/images/gallery/yang-qi917-kkk.jpg",
+    "alt": "Black Myth: Wukong game scene concept by Yang Qi"
+  },
+  {
+    "id": 46,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Character Concepts",
+    "image": "/images/gallery/yang-qi917-lys-new-lc-2-3.jpg",
+    "alt": "Character concepts for Black Myth: Wukong by Yang Qi"
+  },
+  {
+    "id": 47,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Game Shot 02",
+    "image": "/images/gallery/yang-qi917-shot2.jpg",
+    "alt": "Black Myth: Wukong game shot 02"
+  },
+  {
+    "id": 48,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Game Shot 03",
+    "image": "/images/gallery/yang-qi917-shot3.jpg",
+    "alt": "Black Myth: Wukong game shot 03"
+  },
+  {
+    "id": 49,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Game Shot 04",
+    "image": "/images/gallery/yang-qi917-shot4.jpg",
+    "alt": "Black Myth: Wukong game shot 04"
+  },
+  {
+    "id": 50,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Game Shot 05",
+    "image": "/images/gallery/yang-qi917-shot5.jpg",
+    "alt": "Black Myth: Wukong game shot 05"
+  },
+  {
+    "id": 51,
+    "creatorId": "Yang-qi",
+    "artist": "Yang Qi",
+    "title": "Yang Qi — Game Shot 07",
+    "image": "/images/gallery/yang-qi917-shot7.jpg",
+    "alt": "Black Myth: Wukong game shot 07"
+  },
+  {
+    "id": 2,
+    "creatorId": "ross-tran",
+    "artist": "Ross Tran",
+    "title": "Symphony",
+    "image": "/images/gallery/symphony-01.jpeg",
+    "alt": "Symphony illustration by Ross Tran"
+  },
+  {
+    "id": 10,
+    "creatorId": "ross-tran",
+    "artist": "Ross Tran",
+    "title": "Dreamcatcher",
+    "image": "/images/gallery/ross-tran-dreamcatcher-ewb.jpg",
+    "alt": "Dreamcatcher artwork by Ross Tran"
+  },
+  {
+    "id": 11,
+    "creatorId": "ross-tran",
+    "artist": "Ross Tran",
+    "title": "Illustration",
+    "image": "/images/gallery/ross-tran-rosstran-2.jpg",
+    "alt": "Illustration by Ross Tran"
+  },
+  {
+    "id": 12,
+    "creatorId": "ross-tran",
+    "artist": "Ross Tran",
+    "title": "Illustration",
+    "image": "/images/gallery/ross-tran-tumblr-nphmdgx6ti1r5uvbeo1-1280.jpg",
+    "alt": "Illustration by Ross Tran"
+  },
+  {
+    "id": 13,
+    "creatorId": "ross-tran",
+    "artist": "Ross Tran",
+    "title": "Illustration",
+    "image": "/images/gallery/rossdraws-1485e8b2-9aaa-48f3-92da-fa2a960b3b64.webp",
+    "alt": "Illustration by Ross Tran"
+  },
+  {
+    "id": 14,
+    "creatorId": "ross-tran",
+    "artist": "Ross Tran",
+    "title": "Greetings",
+    "image": "/images/gallery/rossdraws-greetings-web.jpg",
+    "alt": "Greetings artwork by Ross Tran"
+  },
+  {
+    "id": 15,
+    "creatorId": "ross-tran",
+    "artist": "Ross Tran",
+    "title": "Journey Poster",
+    "image": "/images/gallery/rossdraws-journey-poster-web-2.jpg",
+    "alt": "Journey poster artwork by Ross Tran"
+  },
+  {
+    "id": 3,
+    "creatorId": "Yukler-boo",
+    "artist": "Yukler boo",
+    "title": "Tatto",
+    "image": "/images/gallery/tatto-01.jpeg",
+    "alt": "Graphic design by Yukler boo"
+  },
+  {
+    "id": 62,
+    "creatorId": "Yukler-boo",
+    "artist": "Yukler boo",
+    "title": "Illustration 01",
+    "image": "/images/gallery/yukler-01.jpeg",
+    "alt": "Artwork by Yukler boo"
+  },
+  {
+    "id": 63,
+    "creatorId": "Yukler-boo",
+    "artist": "Yukler boo",
+    "title": "Illustration 02",
+    "image": "/images/gallery/yukler-02.jpeg",
+    "alt": "Artwork by Yukler boo"
+  },
+  {
+    "id": 64,
+    "creatorId": "Yukler-boo",
+    "artist": "Yukler boo",
+    "title": "Illustration 03",
+    "image": "/images/gallery/yukler-03.jpeg",
+    "alt": "Artwork by Yukler boo"
+  },
+  {
+    "id": 65,
+    "creatorId": "Yukler-boo",
+    "artist": "Yukler boo",
+    "title": "Illustration 04",
+    "image": "/images/gallery/yukler-04.jpg",
+    "alt": "Artwork by Yukler boo"
+  },
+  {
+    "id": 66,
+    "creatorId": "Yukler-boo",
+    "artist": "Yukler boo",
+    "title": "Illustration 05",
+    "image": "/images/gallery/yukler-05.jpg",
+    "alt": "Artwork by Yukler boo"
+  },
+  {
+    "id": 67,
+    "creatorId": "Yukler-boo",
+    "artist": "Yukler boo",
+    "title": "Illustration 06",
+    "image": "/images/gallery/yukler-06.jpg",
+    "alt": "Artwork by Yukler boo"
+  },
+  {
+    "id": 4,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "The Sculpture",
+    "image": "/images/gallery/airipan-01.jpg",
+    "alt": "The Sculpture by Airi Pan"
+  },
+  {
+    "id": 16,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Ratatouille",
+    "image": "/images/gallery/airi-pan-airipan-ratatouille-gallerynucelus-small-01.jpg",
+    "alt": "Ratatouille illustration by Airi Pan"
+  },
+  {
+    "id": 17,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Artboard 13",
+    "image": "/images/gallery/airi-pan-artboard-13.jpg",
+    "alt": "Artboard 13 illustration by Airi Pan"
+  },
+  {
+    "id": 18,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Baiyu Pan — 01",
+    "image": "/images/gallery/airi-pan-baiyupan-artstation-layout-01.jpg",
+    "alt": "Baiyu Pan artwork by Airi Pan"
+  },
+  {
+    "id": 19,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Baiyu Pan — 05",
+    "image": "/images/gallery/airi-pan-baiyupan-artstation-layout-05.jpg",
+    "alt": "Baiyu Pan artwork by Airi Pan"
+  },
+  {
+    "id": 20,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Borzoi",
+    "image": "/images/gallery/airi-pan-borzoi-x-02.jpg",
+    "alt": "Borzoi artwork by Airi Pan"
+  },
+  {
+    "id": 21,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Bunny Worship",
+    "image": "/images/gallery/airi-pan-bunny-worship-07-24-small.jpg",
+    "alt": "Bunny Worship artwork by Airi Pan"
+  },
+  {
+    "id": 22,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Calvary Study",
+    "image": "/images/gallery/airi-pan-calvary-study-airipan-12-2021.jpg",
+    "alt": "Calvary Study by Airi Pan"
+  },
+  {
+    "id": 23,
+    "creatorId": "Airi-pan",
+    "artist": "Airi Pan",
+    "title": "Evangelion",
+    "image": "/images/gallery/airi-pan-evangelion-5-2019-layers-merged-small.jpg",
+    "alt": "Evangelion artwork by Airi Pan"
+  },
+  {
+    "id": 52,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 01",
+    "image": "/images/gallery/kanliu-01.jpg",
+    "alt": "Fantasy character illustration by Kan Liu"
+  },
+  {
+    "id": 53,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 02",
+    "image": "/images/gallery/kanliu-02.jpg",
+    "alt": "Fantasy illustration by Kan Liu"
+  },
+  {
+    "id": 54,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 03",
+    "image": "/images/gallery/kan-liu-03.jpg",
+    "alt": "Character concept artwork by Kan Liu"
+  },
+  {
+    "id": 55,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 04",
+    "image": "/images/gallery/kna-liu-04.jpg",
+    "alt": "Fantasy character artwork by Kan Liu"
+  },
+  {
+    "id": 56,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 05",
+    "image": "/images/gallery/knaliu-05.jpg",
+    "alt": "Fantasy illustration by Kan Liu"
+  },
+  {
+    "id": 57,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 06",
+    "image": "/images/gallery/kanliu-06.jpg",
+    "alt": "Fantasy character concept by Kan Liu"
+  },
+  {
+    "id": 58,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 07",
+    "image": "/images/gallery/kanliu-07.jpg",
+    "alt": "Fantasy character illustration by Kan Liu"
+  },
+  {
+    "id": 59,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 08",
+    "image": "/images/gallery/kanliu-08.jpg",
+    "alt": "Character illustration by Kan Liu"
+  },
+  {
+    "id": 60,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 09",
+    "image": "/images/gallery/kanliu-09.jpg",
+    "alt": "Fantasy artwork by Kan Liu"
+  },
+  {
+    "id": 61,
+    "creatorId": "kan-liu",
+    "artist": "Kan Liu",
+    "title": "Illustration 10",
+    "image": "/images/gallery/kanliu-10.jpg",
+    "alt": "Fantasy character illustration by Kan Liu"
+  }
+]

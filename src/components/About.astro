@@ -1,0 +1,128 @@
+---
+import Hero from './Hero.astro';
+import { getRelativePath } from '../utils/sitePath';
+
+---
+
+<Hero
+    titleHighlight="ABOUT US"
+    description="A living window into the artists, thinkers, and makers who shape the way we see the world."
+/>
+
+<article class="about-page">
+    <section class="about-section about-section--intro" aria-labelledby="about-genesis">
+        <div class="about-section__copy">
+            <span class="about-section__eyebrow">01 / THE BEGINNING</span>
+            <h2 id="about-genesis" class="about-section__title">The Genesis of a Vision</h2>
+            <p>
+                Every creative journey begins with a spark borrowed from someone else’s fire.
+                Long before we ever put brush to canvas, pen to paper, or code to screen, we
+                were shaped by the quiet, profound moments of looking at someone else's
+                masterpiece and feeling the world shift beneath our feet. This digital space
+                was born out of a deep reverence for those pivotal encounters—the artists,
+                thinkers, and makers who didn't just create work, but fundamentally rewired
+                how we perceive reality.
+            </p>
+            <p>
+                We live in a fast-paced era that constantly demands novelty, often forgetting
+                the lineage of inspiration that makes true creation possible. This gallery is
+                our deliberate counter-narrative. It is a slow space, a sanctuary carved out
+                of the digital noise, dedicated to honoring the individuals whose lives and
+                bodies of work serve as our eternal compass. We wanted to build more than a
+                static portfolio or a traditional directory; we wanted to construct a living
+                window—a place where visitors can peer not only at the brilliant artifacts
+                these creators left behind, but also into the raw, vulnerable, and often
+                messy human lives that forged them.
+            </p>
+        </div>
+        <figure class="about-image">
+            <img
+                src={getRelativePath('/images/aboutus-01.jpg', Astro.url.pathname)}
+                alt="Stylized figure holding a pencil, representing the beginning of a creative idea"
+                loading="lazy"
+            />
+        </figure>
+    </section>
+
+    <section class="about-section about-section--window" aria-labelledby="about-window">
+        <figure class="about-image about-image--landscape">
+            <img
+                src={getRelativePath('/images/aboutus-02.jpg', Astro.url.pathname)}
+                alt="Illustrated artist's desk with a computer, sketchbooks, and creative tools"
+                loading="lazy"
+            />
+        </figure>
+        <div class="about-section__copy">
+            <span class="about-section__eyebrow">02 / BEHIND THE WORK</span>
+            <h2 id="about-window" class="about-section__title">
+                A Window Into Their Lives and Creations
+            </h2>
+            <p>
+                Art does not happen in a vacuum. A painting is never just pigment on linen;
+                it is the culmination of a sleepless night, a heartbreak weathered, a
+                political uprising witnessed, or a quiet morning walk through a
+                mist-shrouded forest. By examining the creators alongside their creations,
+                we begin to understand that inspiration is not some mystical, unattainable
+                lightning bolt. Instead, it is an ongoing dialogue between human existence
+                and expression.
+            </p>
+            <p>
+                In these virtual halls, you will find profiles of painters, writers,
+                musicians, filmmakers, and visionaries who dared to look at the world
+                differently. Some achieved legendary status during their lifetimes, while
+                others labored in obscurity, finding peace only in the act of making. What
+                unites them all is an unwavering commitment to their inner truth. Through
+                curated galleries, personal anecdotes, intimate photographs, and deep dives
+                into their philosophies, this platform attempts to bridge the distance
+                between the artist and the admirer.
+            </p>
+        </div>
+    </section>
+
+    <section class="about-section about-section--philosophy" aria-labelledby="about-philosophy">
+        <div class="about-section__copy">
+            <span class="about-section__eyebrow">03 / WHAT GUIDES US</span>
+            <h2 id="about-philosophy" class="about-section__title">Our Philosophy of Curation</h2>
+            <p>
+                Curation, to us, is an act of love and profound respect. We did not build
+                this archive to be exhaustive or encyclopedic. Rather, it is deeply
+                personal—a curated constellation of the spirits that have profoundly
+                altered our own creative trajectory. Every creator featured here has left
+                an indelible fingerprint on how we think, feel, and create.
+            </p>
+            <p>
+                We believe that by sharing the stories of those who inspired us, we create a
+                ripple effect. Inspiration is contagious. When you read about the
+                resilience of a sculptor who lost everything yet found her voice again in
+                clay, or the obsessive dedication of a musician who chased a single elusive
+                melody for decades, it does something to your own spirit. It whispers that
+                your struggles are valid, your curiosity is sacred, and your own creative
+                impulses are worth fighting for.
+            </p>
+        </div>
+    </section>
+
+    <section class="about-section about-section--forward" aria-labelledby="about-forward">
+        <div class="about-section__copy">
+            <span class="about-section__eyebrow">04 / WHAT COMES NEXT</span>
+            <h2 id="about-forward" class="about-section__title">Looking Forward</h2>
+            <p>
+                As this platform grows, we envision it expanding into a gathering place for
+                kindred spirits—a community of seekers who understand that art is essential
+                to survival. Whether you are an aspiring creator looking for a spark, an
+                established artist searching for roots, or simply a wanderer who appreciates
+                the beauty of a well-told story, you belong here.
+            </p>
+            <p>
+                Take your time as you wander through these digital rooms. Linger on the
+                details. Read the stories behind the brushstrokes, listen to the echoes of
+                their philosophies, and allow yourself to be moved. After all, we are all
+                just a collection of the things that have inspired us, passing the torch
+                forward into the dark, hoping to illuminate the path for someone else.
+            </p>
+            <p class="about-section__welcome">
+                Welcome to our gallery. <span>Welcome home.</span>
+            </p>
+        </div>
+    </section>
+</article>

@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A gallery of contemporary artists and visual concepts."><script>
+            // Obnovení motivu před vykreslením stránky zabrání krátkému zobrazení nesprávných barev.
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.dataset.theme = 'dark';
+                }
+            } catch (error) {
+                console.error('Unable to load the saved theme preference.', error);
+            }
+        </script><link rel="stylesheet" href="../_astro/global.B0C-NvEu.css"><link rel="icon" type="image/png" href="../_astro/logo.BnYxDKyF.png"><title>About | Theme Gallery</title></head><body><div class="site"><!-- Sdílená navigace se zobrazuje na každé routě. --><nav class="navbar" aria-label="Hlavní navigace"><!-- Tlačítko mění data-theme na html; aria-pressed oznamuje aktuální stav. --><button class="navbar__theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" data-theme-toggle><svg class="navbar__theme-icon navbar__theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path></svg><svg class="navbar__theme-icon navbar__theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg></button><div class="navbar__inner"><!-- Relativní cesta dovoluje otevřít sestavený web i z vnořených adresářů. --><a href="../index.html" class="navbar__brand" aria-label="Theme Gallery home"><img src="../_astro/logo.BnYxDKyF.png" alt="Theme Gallery" class="navbar__logo"></a><div class="navbar__actions"><button class="navbar__toggle" type="button" aria-label="Toggle main navigation" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle><span class="navbar__toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="navbar__toggle-label">Menu</span></button></div></div><!-- ID propojuje panel s aria-controls na mobilním tlačítku nabídky. --><div class="navbar__panel" id="primary-navigation" data-nav-panel><div class="navbar__links"><a class="navbar__link" href="../index.html">Home</a><a class="navbar__link navbar__link--active" href="../about/index.html" aria-current="page">About</a><a class="navbar__link" href="../creators/index.html">Creators</a><a class="navbar__link" href="../gallery/index.html">Gallery</a></div></div></nav><script>
+    // Stav tlačítka a třída nabídky zůstávají synchronizované i pro asistivní technologie.
+    // Skript pracuje s datovými atributy, které slouží jako stabilní háčky pro interakci.
+    const toggle = document.querySelector('[data-nav-toggle]');
+    const panel = document.querySelector('[data-nav-panel]');
+    const themeToggle = document.querySelector('[data-theme-toggle]');
+    const root = document.documentElement;
+
+    toggle?.addEventListener('click', () => {
+        // aria-expanded je zdroj stavu tlačítka; stejný stav se promítne do CSS modifikátoru panelu.
+        const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!isOpen));
+        panel?.classList.toggle('navbar__panel--open', !isOpen);
+    });
+
+    panel?.querySelectorAll('.navbar__link').forEach((link) => {
+        link.addEventListener('click', () => {
+            // Po volbě stránky se mobilní nabídka zavře, aby nezůstala otevřená nad novým obsahem.
+            toggle?.setAttribute('aria-expanded', 'false');
+            panel.classList.remove('navbar__panel--open');
+        });
+    });
+
+    themeToggle?.addEventListener('click', () => {
+        // Uloženou volbu může společný Layout obnovit při dalším načtení stránky.
+        const isDark = root.dataset.theme !== 'dark';
+        root.dataset.theme = isDark ? 'dark' : 'light';
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.setAttribute(
+            'aria-label',
+            isDark ? 'Switch to light mode' : 'Switch to dark mode'
+        );
+
+        // localStorage nemusí být dostupné, proto chyba neblokuje přepnutí motivu v aktuální stránce.
+        try {
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        } catch (error) {
+            console.error('Unable to save the theme preference.', error);
+        }
+    });
+
+    if (themeToggle) {
+        // Synchronizace počátečního přístupného stavu s motivem načteným v Layoutu.
+        const isDark = root.dataset.theme === 'dark';
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.setAttribute(
+            'aria-label',
+            isDark ? 'Switch to light mode' : 'Switch to dark mode'
+        );
+    }
+</script><!-- Stránková komponenta se vloží do jediného hlavního obsahu dokumentu. --><main class="site__main"><!-- header dává úvodnímu bloku s hlavním nadpisem sémantický význam. --><header class="hero"><div class="hero__content"><span class="hero__tagline">COLLECTION 2026</span><h1 class="hero__title">THE <span class="hero__highlight">ABOUT US</span></h1><p class="hero__description">A living window into the artists, thinkers, and makers who shape the way we see the world.</p></div><!-- Podmínka zabrání vytvoření prázdného obrázkového prostoru, pokud stránka obrázek nemá. --></header><!-- article označuje samostatný celek; každá section má vlastní nadpis propojený přes aria-labelledby. --><article class="about-page"><!-- První oddíl představuje vznik a záměr galerie. --><section class="about-section about-section--intro" aria-labelledby="about-genesis"><div class="about-section__copy"><span class="about-section__eyebrow">01 / THE BEGINNING</span><h2 id="about-genesis" class="about-section__title">The Genesis of a Vision</h2><p>Every creative journey begins with a spark borrowed from someone else’s fire. Long before we ever put brush to canvas, pen to paper, or code to screen, we were shaped by the quiet, profound moments of looking at someone else's masterpiece and feeling the world shift beneath our feet. This digital space was born out of a deep reverence for those pivotal encounters—the artists, thinkers, and makers who didn't just create work, but fundamentally rewired how we perceive reality.</p><p>We live in a fast-paced era that constantly demands novelty, often forgetting the lineage of inspiration that makes true creation possible. This gallery is our deliberate counter-narrative. It is a slow space, a sanctuary carved out of the digital noise, dedicated to honoring the individuals whose lives and bodies of work serve as our eternal compass. We wanted to build more than a static portfolio or a traditional directory; we wanted to construct a living window—a place where visitors can peer not only at the brilliant artifacts these creators left behind, but also into the raw, vulnerable, and often messy human lives that forged them.</p></div><figure class="about-image"><img src="../images/aboutus-01.jpg" alt="Stylized figure holding a pencil, representing the beginning of a creative idea" loading="lazy"></figure></section><!-- Druhý oddíl propojuje tvorbu s příběhem jejího autora. --><section class="about-section about-section--window" aria-labelledby="about-window"><figure class="about-image about-image--landscape"><img src="../images/aboutus-02.jpg" alt="Illustrated artist's desk with a computer, sketchbooks, and creative tools" loading="lazy"></figure><div class="about-section__copy"><span class="about-section__eyebrow">02 / BEHIND THE WORK</span><h2 id="about-window" class="about-section__title">A Window Into Their Lives and Creations</h2><p>Art does not happen in a vacuum. A painting is never just pigment on linen; it is the culmination of a sleepless night, a heartbreak weathered, a political uprising witnessed, or a quiet morning walk through a mist-shrouded forest. By examining the creators alongside their creations, we begin to understand that inspiration is not some mystical, unattainable lightning bolt. Instead, it is an ongoing dialogue between human existence and expression.</p><p>In these virtual halls, you will find profiles of painters, writers, musicians, filmmakers, and visionaries who dared to look at the world differently. Some achieved legendary status during their lifetimes, while others labored in obscurity, finding peace only in the act of making. What unites them all is an unwavering commitment to their inner truth. Through curated galleries, personal anecdotes, intimate photographs, and deep dives into their philosophies, this platform attempts to bridge the distance between the artist and the admirer.</p></div></section><!-- Kontrastní oddíl shrnuje princip kurátorského výběru. --><section class="about-section about-section--philosophy" aria-labelledby="about-philosophy"><div class="about-section__copy"><span class="about-section__eyebrow">03 / WHAT GUIDES US</span><h2 id="about-philosophy" class="about-section__title">Our Philosophy of Curation</h2><p>Curation, to us, is an act of love and profound respect. We did not build this archive to be exhaustive or encyclopedic. Rather, it is deeply personal—a curated constellation of the spirits that have profoundly altered our own creative trajectory. Every creator featured here has left an indelible fingerprint on how we think, feel, and create.</p><p>We believe that by sharing the stories of those who inspired us, we create a ripple effect. Inspiration is contagious. When you read about the resilience of a sculptor who lost everything yet found her voice again in clay, or the obsessive dedication of a musician who chased a single elusive melody for decades, it does something to your own spirit. It whispers that your struggles are valid, your curiosity is sacred, and your own creative impulses are worth fighting for.</p></div></section><!-- Závěrečný oddíl uzavírá představení projektu a vítá návštěvníka. --><section class="about-section about-section--forward" aria-labelledby="about-forward"><div class="about-section__copy"><span class="about-section__eyebrow">04 / WHAT COMES NEXT</span><h2 id="about-forward" class="about-section__title">Looking Forward</h2><p>As this platform grows, we envision it expanding into a gathering place for kindred spirits—a community of seekers who understand that art is essential to survival. Whether you are an aspiring creator looking for a spark, an established artist searching for roots, or simply a wanderer who appreciates the beauty of a well-told story, you belong here.</p><p>Take your time as you wander through these digital rooms. Linger on the details. Read the stories behind the brushstrokes, listen to the echoes of their philosophies, and allow yourself to be moved. After all, we are all just a collection of the things that have inspired us, passing the torch forward into the dark, hoping to illuminate the path for someone else.</p><p class="about-section__welcome">Welcome to our gallery. <span>Welcome home.</span></p></div></section></article></main><footer class="site__footer"><p>&copy; 2026 Theme Gallery. Všechna práva vyhrazena.</p></footer></div></body></html>

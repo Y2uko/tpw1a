@@ -1,0 +1,15 @@
+---
+import { getRelativePath } from '../utils/sitePath';
+
+
+interface Props {
+    href: string; 
+    variant?: 'outline'; 
+}
+
+const { href, variant = 'outline' } = Astro.props;
+---
+
+<a class:list={['button', `button--${variant}`]} href={getRelativePath(href, Astro.url.pathname)}>
+    <slot />
+</a>

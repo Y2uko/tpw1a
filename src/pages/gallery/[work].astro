@@ -1,0 +1,89 @@
+---
+import creatorsData from '../../data/creators.json';
+import galleryItems from '../../data/gallery.json';
+import Button from '../../components/Button.astro';
+import Layout from '../../layouts/Layout.astro';
+import { getRelativePath } from '../../utils/sitePath';
+
+export function getStaticPaths() {
+    const featuredWorks = galleryItems.filter(
+        (item): item is typeof item & { workSlug: string } =>
+            Boolean(item.type && item.workSlug),
+    );
+
+    return featuredWorks.map((work) => {
+        const creator = creatorsData.find((item) => item.id === work.creatorId);
+
+        if (!creator) {
+            throw new Error(`No creator found for project "${work.title}".`);
+        }
+
+        return {
+            params: { work: work.workSlug },
+            props: {
+                work,
+                creator,
+                workImages: galleryItems.filter((item) => item.workSlug === work.workSlug),
+            },
+        };
+    });
+}
+
+const { work, creator, workImages } = Astro.props;
+---
+
+<Layout title={`${work.title} | ${creator.name}`}>
+    <section class="work-detail" aria-labelledby="work-detail-title">
+        <a class="button button--outline" href={getRelativePath('/gallery/', Astro.url.pathname)}>
+            &larr; ZPĚT DO GALERIE
+        </a>
+
+        <div class="work-detail__intro">
+            <div class="work-detail__cover">
+                <img
+                    src={getRelativePath(work.image, Astro.url.pathname)}
+                    alt={work.alt}
+                />
+            </div>
+            <div class="work-detail__content">
+                <span class="work-detail__type">
+                    {work.type === 'comic' ? 'MANGA / KOMIKS' : 'GAME CONCEPT ART'}
+                </span>
+                <h1 id="work-detail-title" class="work-detail__title">{work.title}</h1>
+                <p class="work-detail__summary">{work.summary}</p>
+                <a
+                    class="work-detail__creator"
+                    href={getRelativePath(`/creators/${creator.id}/`, Astro.url.pathname)}
+                >
+                    {creator.name} &rarr;
+                </a>
+            </div>
+        </div>
+
+        {
+            workImages.length > 1 && (
+                <section class="work-detail__gallery" aria-labelledby="work-gallery-title">
+                    <h2 id="work-gallery-title">VÍCE Z DÍLA</h2>
+                    <div class="work-detail__grid">
+                        {workImages
+                            .filter((image) => image.id !== work.id)
+                            .map((image) => (
+                                <figure class="work-detail__image">
+                                    <img
+                                        src={getRelativePath(image.image, Astro.url.pathname)}
+                                        alt={image.alt}
+                                        loading="lazy"
+                                    />
+                                    <figcaption>{image.title}</figcaption>
+                                </figure>
+                            ))}
+                    </div>
+                </section>
+            )
+        }
+
+        <div class="work-detail__actions">
+            <Button href={`/creators/${creator.id}/`}>PROZKOUMAT AUTORA</Button>
+        </div>
+    </section>
+</Layout>

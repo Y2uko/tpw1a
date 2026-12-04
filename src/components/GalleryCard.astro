@@ -1,0 +1,59 @@
+---
+import { getRelativePath } from '../utils/sitePath';
+import type { GalleryItem } from '../types/content';
+
+
+interface Props {
+    item: GalleryItem;
+    initiallyHidden?: boolean;
+}
+
+const { item, initiallyHidden = false } = Astro.props;
+---
+
+<article
+    class="gallery-card"
+    data-gallery-card
+    data-creator-id={item.creatorId}
+    hidden={initiallyHidden}
+>
+    {
+        item.type && item.workSlug ? (
+            <a
+                class="gallery-card__work-link"
+                href={getRelativePath(`/gallery/${item.workSlug}/`, Astro.url.pathname)}
+                aria-label={`Více o díle ${item.title}`}
+            >
+                <div class="gallery-card__image-wrapper">
+                    <img
+                        src={getRelativePath(item.image, Astro.url.pathname)}
+                        alt={item.alt}
+                        class="gallery-card__image"
+                        loading="lazy"
+                    />
+                    <span class="gallery-card__badge">
+                        {item.type === 'comic' ? 'MANGA · VÍCE' : 'GAME ART · VÍCE'}
+                    </span>
+                </div>
+            </a>
+        ) : (
+            <div class="gallery-card__image-wrapper">
+                <img
+                    src={getRelativePath(item.image, Astro.url.pathname)}
+                    alt={item.alt}
+                    class="gallery-card__image"
+                    loading="lazy"
+                />
+            </div>
+        )
+    }
+    <h2 class="gallery-card__caption">
+        <a
+            class="gallery-card__artist"
+            href={getRelativePath(`/creators/${item.creatorId}/`, Astro.url.pathname)}
+        >
+            {item.artist}
+        </a>
+        , <span class="gallery-card__title">"{item.title}"</span>
+    </h2>
+</article>

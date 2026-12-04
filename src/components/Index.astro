@@ -1,0 +1,38 @@
+---
+import galleryItems from '../data/gallery.json';
+import GalleryCard from './GalleryCard.astro';
+import Hero from './Hero.astro';
+
+const featuredItemIds = [1, 2, 3, 4, 8, 46, 52];
+const featuredItems = featuredItemIds
+    .map((id) => galleryItems.find((item) => item.id === id))
+    .filter((item) => item !== undefined);
+const heroItem = galleryItems.find((item) => item.id === 57);
+---
+
+<Hero
+    titleHighlight="Gallery"
+    description="Ponořte se hluboko do rozsáhlého a neustále se rozrůstajícího archivu současných uměleckých děl, progresivních vizuálních konceptů a experimentálních instalací. Objevte unikátní pohledy tvůrců, kteří boří tradiční hranice, reflektují aktuální společenská témata a posouvají limity moderní estetiky."
+    image={heroItem?.image}
+    imageAlt={heroItem?.alt}
+/>
+
+
+
+<section class="gallery-section" aria-label="Gallery collection">
+    <div class="gallery-section__frame">
+        <div class="gallery-section__grid">
+            {featuredItems.map((item) => <GalleryCard item={item} />)}
+        </div>
+    </div>
+</section>
+
+<section class="welcome-section" aria-labelledby="welcome-title">
+    <div class="welcome-section__copy">
+        <span class="welcome-section__eyebrow">VÍTEJTE V GALERII</span>
+        <h2 id="welcome-title">Umění, které stojí za to objevovat.</h2>
+        <p>
+            Objevte fascinující a pestrý svět vizuálního umění a nechte se vtáhnout do tvorby talentovaných ilustrátorů, vizionářských concept artistů a originálních autorů mangy. Každé jedno dílo, ať už jde o detailní digitální malbu, dynamickou skicu nebo propracovaný komiksový panel, v sobě nese jedinečný rukopis, hluboký osobní pohled a strhující příběh. Vstupte do prostoru, kde fantazie nezná hranic, a načerpejte čerstvou inspiraci pro vlastní tvůrčí projekty i každodenní život.
+        </p>
+    </div>
+</section>

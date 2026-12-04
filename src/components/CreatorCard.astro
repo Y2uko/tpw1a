@@ -1,0 +1,36 @@
+---
+import { getRelativePath } from '../utils/sitePath';
+import type { Creator } from '../types/content';
+
+
+interface Props {
+    creator: Creator;
+}
+
+const { creator } = Astro.props;
+---
+
+<article class="creator-card">
+    <a
+        class="creator-card__link"
+        href={getRelativePath(`/creators/${creator.id}/`, Astro.url.pathname)}
+        aria-label={`Prozkoumat profil: ${creator.name}`}
+    >
+        <span class="creator-card__image-wrapper">
+            <img
+                src={getRelativePath(creator.image, Astro.url.pathname)}
+                alt={creator.name}
+                class="creator-card__image"
+                loading="lazy"
+            />
+        </span>
+        <div class="creator-card__info">
+            <span class="creator-card__role">{creator.role}</span>
+            <h2 class="creator-card__name">
+                {creator.name}
+            </h2>
+            <span class="creator-card__preview">{creator.bio}</span>
+            <span class="creator-card__action">PROZKOUMAT PROFIL &rarr;</span>
+        </div>
+    </a>
+</article>

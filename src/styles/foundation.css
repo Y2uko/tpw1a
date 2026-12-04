@@ -1,0 +1,110 @@
+/* Pořadí vrstev určuje jejich prioritu; utility mohou přepsat výchozí styly komponent. */
+@layer reset, tokens, base, components, utilities;
+
+@layer reset {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    html {
+        min-width: 320px;
+        scroll-behavior: smooth;
+    }
+
+    body,
+    h1,
+    h2,
+    p,
+    blockquote,
+    figure {
+        margin: 0;
+    }
+
+    button,
+    a {
+        font: inherit;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+    }
+}
+
+@layer tokens {
+    :root {
+        color-scheme: light;
+        --color-background: #f5efdf;
+        --color-text: #34231d;
+        --color-accent: #ab1509;
+        --color-accent-text: #912216;
+        --color-accent-strong: #8d1b10;
+        --color-accent-glow: rgb(171 21 9 / 10%);
+        --color-highlight: #8a6500;
+        --color-highlight-glow: rgb(209 169 53 / 13%);
+        --color-border: rgb(75 48 36 / 20%);
+        --color-surface: #fff9e9;
+        --color-surface-raised: #ede2cc;
+        --color-inverse-background: #ab1509;
+        --color-inverse-text: #fff7d3;
+        --color-inverse-accent: #ffe48c;
+        --font-family-main: 'Space Grotesk', sans-serif;
+        --space-1: 0.5rem;
+        --space-2: 1rem;
+        --space-3: 1.5rem;
+        --space-4: 2rem;
+        --space-5: 2.5rem;
+        --space-6: 4rem;
+        --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    :root[data-theme='dark'] {
+        color-scheme: dark;
+        --color-background: #211916;
+        --color-text: #f8edcc;
+        --color-accent: #e06a52;
+        --color-accent-text: #f0c96a;
+        --color-accent-strong: #863328;
+        --color-accent-glow: rgb(224 106 82 / 13%);
+        --color-highlight: #f0c96a;
+        --color-highlight-glow: rgb(240 201 106 / 9%);
+        --color-border: rgb(248 237 204 / 18%);
+        --color-surface: #30231e;
+        --color-surface-raised: #3a2a23;
+        --color-inverse-background: #fff7d3;
+        --color-inverse-text: #34231d;
+        --color-inverse-accent: #ab1509;
+    }
+}
+
+@layer base {
+    body {
+        background-color: var(--color-background);
+        color: var(--color-text);
+        font-family: var(--font-family-main);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 4px;
+    }
+
+    button {
+        color: inherit;
+    }
+}
+
+@layer utilities {
+    .u-visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+}

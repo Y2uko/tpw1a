@@ -1,0 +1,47 @@
+
+[
+  {
+    "id": "kei-urana",
+    "name": "KEI URANA",
+    "role": "Manga Creator",
+    "bio": "Kei Urana pochází z Hirošimy a začala kreslit vlastní mangu už na základní škole. Před sérií Gachiakuta vytvořila oceněné one-shoty Nokase a Shikido a pracovala jako asistentka na Fire Force.",
+    "image": "/images/kei-urana-02.jpeg",
+    "quote": "\"Surová síla příběhu se skrývá v místech, kam ostatní odmítají pohlédnout.\""
+  },
+  {
+    "id": "Yang-qi",
+    "name": "YANG QI",
+    "role": "Concept Artist & Art Director",
+    "bio": "Yang Qi se věnuje herní tvorbě a art direction. Tradiční čínskou malbu studoval od dětství a později ji propojil s digitálním uměním; podílel se na vizuální podobě Black Myth: Wukong.",
+    "image": "/images/Yang-Qi.jpeg"
+  },
+  {
+    "id": "ross-tran",
+    "name": "ROSS TRAN",
+    "role": "Concept Artist & Illustrator",
+    "bio": "Ross Tran, známý také jako RossDraws, vytváří barevné fantasy ilustrace a návrhy postav. Kromě vlastní tvorby sdílí výuková videa a vytvořil ilustrační knihu NIMA: The Black Lotus.",
+    "image": "/images/ross-tran.jpeg",
+    "quote": "\"Umění je o objevování vlastní vnitřní záře a odvaze sdílet svůj osobitý svět s ostatními.\""
+  },
+  {
+    "id": "Yukler-boo",
+    "name": "YUKLER BOO",
+    "role": "Graphic Designer & Illustrator",
+    "bio": "O profesní cestě Yukler boo není dostatek ověřených informací. Její tvorbu v galerii zastupují grafické návrhy a ilustrace.",
+    "image": "/images/yukler-boo.jpeg"
+  },
+  {
+    "id": "Airi-pan",
+    "name": "AIRI PAN",
+    "role": "Concept Artist, Illustrator & Creative Director",
+    "bio": "Airi Pan je Concept Artist a Illustrator z Los Angeles, která tvoří pro hry, animaci a film. Ve své práci propojuje východní a západní vlivy a působí v Riot Games.",
+    "image": "/images/airi-pan.jpeg"
+  },
+  {
+    "id": "kan-liu",
+    "name": "KAN LIU",
+    "role": "Concept Artist & Illustrator",
+    "bio": "Kan Liu sdílí své ilustrace na ArtStationu pod jménem artof666k. Jeho tvorba zachycuje fantasy postavy v dynamických scénách a propojuje výrazné barvy, pohyb a malířský styl.",
+    "image": "/images/kan-liu.jpg"
+  }
+]

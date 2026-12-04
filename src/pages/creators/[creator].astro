@@ -1,0 +1,40 @@
+---
+import creatorsData from '../../data/creators.json';
+import Layout from '../../layouts/Layout.astro';
+import { getRelativePath } from '../../utils/sitePath';
+
+export function getStaticPaths() {
+    return creatorsData.map((creator) => ({
+        params: { creator: creator.id },
+        props: { creator },
+    }));
+}
+
+const { creator } = Astro.props;
+---
+
+<Layout title={`${creator.name} | Creators`}>
+    <section class="creators-section creator-detail" aria-labelledby="creator-name">
+        <a class="button button--outline" href={getRelativePath('/creators/', Astro.url.pathname)}>
+            &larr; ZPĚT NA SEZNAM
+        </a>
+
+        <div class="creator-detail__container">
+            <div class="creator-detail__image-box">
+                <img
+                    src={getRelativePath(creator.image, Astro.url.pathname)}
+                    alt={creator.name}
+                    class="creator-detail__image"
+                />
+            </div>
+            <div class="creator-detail__content">
+                <span class="creator-detail__role">{creator.role}</span>
+                <h1 id="creator-name" class="creator-detail__name">{creator.name}</h1>
+                <p class="creator-detail__bio">{creator.bio}</p>
+                {creator.quote && (
+                    <blockquote class="creator-detail__quote">{creator.quote}</blockquote>
+                )}
+            </div>
+        </div>
+    </section>
+</Layout>

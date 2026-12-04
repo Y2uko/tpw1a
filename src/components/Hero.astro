@@ -1,0 +1,37 @@
+---
+import { getRelativePath } from '../utils/sitePath';
+
+
+interface Props {
+    eyebrow?: string;
+    titleStart?: string;
+    titleHighlight: string;
+    description: string;
+    image?: string;
+    imageAlt?: string;
+}
+
+const {
+    eyebrow = 'COLLECTION 2026',
+    titleStart = 'THE',
+    titleHighlight,
+    description,
+    image,
+    imageAlt = '',
+} = Astro.props;
+---
+
+<header class:list={['hero', { 'hero--with-image': image }]}>
+    <div class="hero__content">
+        <span class="hero__tagline">{eyebrow}</span>
+        <h1 class="hero__title">
+            {titleStart} <span class="hero__highlight">{titleHighlight}</span>
+        </h1>
+        <p class="hero__description">{description}</p>
+    </div>
+    {image && (
+        <figure class="hero__artwork">
+            <img src={getRelativePath(image, Astro.url.pathname)} alt={imageAlt} />
+        </figure>
+    )}
+</header>

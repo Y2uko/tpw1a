@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A gallery of contemporary artists and visual concepts."><script>
+            // Obnovení motivu před vykreslením stránky zabrání krátkému zobrazení nesprávných barev.
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.dataset.theme = 'dark';
+                }
+            } catch (error) {
+                console.error('Unable to load the saved theme preference.', error);
+            }
+        </script><link rel="stylesheet" href="../../_astro/global.B0C-NvEu.css"><link rel="icon" type="image/png" href="../../_astro/logo.BnYxDKyF.png"><title>KAN LIU | Creators</title></head><body><div class="site"><!-- Sdílená navigace se zobrazuje na každé routě. --><nav class="navbar" aria-label="Hlavní navigace"><!-- Tlačítko mění data-theme na html; aria-pressed oznamuje aktuální stav. --><button class="navbar__theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" data-theme-toggle><svg class="navbar__theme-icon navbar__theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path></svg><svg class="navbar__theme-icon navbar__theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg></button><div class="navbar__inner"><!-- Relativní cesta dovoluje otevřít sestavený web i z vnořených adresářů. --><a href="../../index.html" class="navbar__brand" aria-label="Theme Gallery home"><img src="../../_astro/logo.BnYxDKyF.png" alt="Theme Gallery" class="navbar__logo"></a><div class="navbar__actions"><button class="navbar__toggle" type="button" aria-label="Toggle main navigation" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle><span class="navbar__toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="navbar__toggle-label">Menu</span></button></div></div><!-- ID propojuje panel s aria-controls na mobilním tlačítku nabídky. --><div class="navbar__panel" id="primary-navigation" data-nav-panel><div class="navbar__links"><a class="navbar__link" href="../../index.html">Home</a><a class="navbar__link" href="../../about/index.html">About</a><a class="navbar__link" href="../../creators/index.html">Creators</a><a class="navbar__link" href="../../gallery/index.html">Gallery</a></div></div></nav><script>
+    // Stav tlačítka a třída nabídky zůstávají synchronizované i pro asistivní technologie.
+    // Skript pracuje s datovými atributy, které slouží jako stabilní háčky pro interakci.
+    const toggle = document.querySelector('[data-nav-toggle]');
+    const panel = document.querySelector('[data-nav-panel]');
+    const themeToggle = document.querySelector('[data-theme-toggle]');
+    const root = document.documentElement;
+
+    toggle?.addEventListener('click', () => {
+        // aria-expanded je zdroj stavu tlačítka; stejný stav se promítne do CSS modifikátoru panelu.
+        const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!isOpen));
+        panel?.classList.toggle('navbar__panel--open', !isOpen);
+    });
+
+    panel?.querySelectorAll('.navbar__link').forEach((link) => {
+        link.addEventListener('click', () => {
+            // Po volbě stránky se mobilní nabídka zavře, aby nezůstala otevřená nad novým obsahem.
+            toggle?.setAttribute('aria-expanded', 'false');
+            panel.classList.remove('navbar__panel--open');
+        });
+    });
+
+    themeToggle?.addEventListener('click', () => {
+        // Uloženou volbu může společný Layout obnovit při dalším načtení stránky.
+        const isDark = root.dataset.theme !== 'dark';
+        root.dataset.theme = isDark ? 'dark' : 'light';
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.setAttribute(
+            'aria-label',
+            isDark ? 'Switch to light mode' : 'Switch to dark mode'
+        );
+
+        // localStorage nemusí být dostupné, proto chyba neblokuje přepnutí motivu v aktuální stránce.
+        try {
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        } catch (error) {
+            console.error('Unable to save the theme preference.', error);
+        }
+    });
+
+    if (themeToggle) {
+        // Synchronizace počátečního přístupného stavu s motivem načteným v Layoutu.
+        const isDark = root.dataset.theme === 'dark';
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.setAttribute(
+            'aria-label',
+            isDark ? 'Switch to light mode' : 'Switch to dark mode'
+        );
+    }
+</script><!-- Stránková komponenta se vloží do jediného hlavního obsahu dokumentu. --><main class="site__main"><section class="creators-section creator-detail" aria-labelledby="creator-name"><a class="button button--outline" href="../../creators/index.html">&larr; ZPĚT NA SEZNAM</a><div class="creator-detail__container"><div class="creator-detail__image-box"><img src="../../images/kan-liu.jpg" alt="KAN LIU" class="creator-detail__image"></div><div class="creator-detail__content"><span class="creator-detail__role">Concept Artist &amp; Illustrator</span><h1 id="creator-name" class="creator-detail__name">KAN LIU</h1><p class="creator-detail__bio">Kan Liu sdílí své ilustrace na ArtStationu pod jménem artof666k. Jeho tvorba zachycuje fantasy postavy v dynamických scénách a propojuje výrazné barvy, pohyb a malířský styl.</p></div></div></section></main><footer class="site__footer"><p>&copy; 2026 Theme Gallery. Všechna práva vyhrazena.</p></footer></div></body></html>

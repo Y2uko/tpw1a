@@ -1,0 +1,113 @@
+---
+import galleryItems from '../data/gallery.json';
+import creatorsData from '../data/creators.json';
+import Button from './Button.astro';
+import GalleryCard from './GalleryCard.astro';
+import Hero from './Hero.astro';
+import { getRelativePath } from '../utils/sitePath';
+
+const galleryEntries = galleryItems.filter((item) => item.type || !item.workSlug);
+const creatorIdsWithWork = new Set(galleryEntries.map((item) => item.creatorId));
+const creatorsWithWork = creatorsData.filter((creator) => creatorIdsWithWork.has(creator.id));
+const getArtworkLabel = (count: number) =>
+    count === 1 ? 'dílo' : count >= 2 && count <= 4 ? 'díla' : 'děl';
+const creatorsWithArtworkCounts = creatorsWithWork.map((creator) => {
+    const artworkCount = galleryEntries.filter((item) => item.creatorId === creator.id).length;
+    return { ...creator, artworkCount, artworkLabel: getArtworkLabel(artworkCount) };
+});
+const defaultCreator = creatorsWithArtworkCounts[0];
+const defaultCreatorId = defaultCreator?.id;
+const defaultArtworkCount = defaultCreator?.artworkCount ?? 0;
+---
+
+<Hero
+    titleHighlight="Gallery"
+    description="Prozkoumejte kompletní archiv současných uměleckých děl a vizuálních konceptů."
+/>
+
+<section class="gallery-section gallery-section--filtered" aria-label="Gallery collection">
+    <aside class="gallery-filters" data-gallery-filters aria-labelledby="gallery-filters-title">
+        <h2 id="gallery-filters-title" class="gallery-filters__title">
+            PROZKOUMAT PODLE AUTORA
+        </h2>
+        <p class="gallery-filters__hint">Vyberte autora, jehož tvorbu chcete zobrazit.</p>
+
+        <fieldset class="gallery-filters__list">
+            <legend class="gallery-filters__legend u-visually-hidden">Autoři</legend>
+            {creatorsWithArtworkCounts.map((creator) => (
+                <label class="gallery-filter">
+                    <input
+                        class="gallery-filter__checkbox"
+                        type="radio"
+                        name="gallery-author"
+                        value={creator.id}
+                        checked={creator.id === defaultCreatorId}
+                        data-gallery-author
+                        data-artwork-count={creator.artworkCount}
+                        data-artwork-label={creator.artworkLabel}
+                    />
+                    <img
+                        class="gallery-filter__portrait"
+                        src={getRelativePath(creator.image, Astro.url.pathname)}
+                        alt=""
+                        aria-hidden="true"
+                        loading="lazy"
+                    />
+                    <span class="gallery-filter__identity">
+                        <span class="gallery-filter__name">{creator.name}</span>
+                        <span class="gallery-filter__role">{creator.role}</span>
+                    </span>
+                </label>
+            ))}
+        </fieldset>
+
+        <p class="gallery-filters__count" aria-live="polite" data-gallery-count>
+            {defaultArtworkCount} {getArtworkLabel(defaultArtworkCount)}
+        </p>
+    </aside>
+
+    <div class="gallery-section__frame">
+        <div class="gallery-section__grid">
+            {galleryEntries.map((item) => (
+                <GalleryCard
+                    item={item}
+                    initiallyHidden={item.creatorId !== defaultCreatorId}
+                />
+            ))}
+        </div>
+        <p class="gallery-section__empty" hidden={defaultArtworkCount > 0} data-gallery-empty>
+            Vyberte autora a zobrazte jeho tvorbu.
+        </p>
+    </div>
+
+</section>
+
+<script is:inline>
+    const filters = document.querySelector('[data-gallery-filters]');
+
+    if (filters) {
+        const cards = document.querySelectorAll('[data-gallery-card]');
+        const count = filters.querySelector('[data-gallery-count]');
+        const emptyMessage = document.querySelector('[data-gallery-empty]');
+
+        const updateGallery = () => {
+            const selectedAuthor = filters.querySelector('[data-gallery-author]:checked');
+            if (!selectedAuthor) return;
+
+            for (const card of cards) {
+                card.hidden = card.dataset.creatorId !== selectedAuthor.value;
+            }
+
+            if (count) {
+                count.textContent =
+                    `${selectedAuthor.dataset.artworkCount} ${selectedAuthor.dataset.artworkLabel}`;
+            }
+
+            if (emptyMessage) {
+                emptyMessage.hidden = Number(selectedAuthor.dataset.artworkCount) > 0;
+            }
+        };
+
+        filters.addEventListener('change', updateGallery);
+    }
+</script>
