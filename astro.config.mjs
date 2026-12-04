@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   output: 'static',
   vite: {
-    base: './',
+    base: './tpw1a',
   },
   site: 'https://y2uko.github.io',
   base: '/tpw1a',
